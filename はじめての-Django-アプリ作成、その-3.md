@@ -105,7 +105,8 @@ urlpatterns = [
 ```
 <li><a href="{% url 'detail' question.id %}">{{ question.question_text }}</a></li>
 ```
-以下の形にし、名前空間つきの詳細ビューを指すようにします:  ```
+以下の形にし、名前空間つきの詳細ビューを指すようにします:  
+```
 <li><a href="{% url 'polls:detail' question.id %}">{{ question.question_text }}</a></li>
 ```
 
