@@ -1,4 +1,4 @@
-'''python
+```python
 #Pythonリストをつかったちょっとしたクイズプログラム例
 #リストを作成
 colors = ["apple", "orange", "banana"]
@@ -9,4 +9,4 @@ if guess in colors:
     print("正解です！")
 else:
     print("外れ！また挑戦してください。")
-'''
+```
