@@ -1,7 +1,7 @@
 ```python
 #任意のキーを入力させるプログラムを書こう。
 #入力されたキーを使って、辞書から、バリューを取得して表示しよう
-profile = { "height" : 164.5,
+profile = { 
     "eyes" : "brown",
     "area" : "ibaraki",
     "color" : "orange",
